@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "demo",
+  "test_command": "python3 -m unittest discover -v",
+  "timezone": "Asia/Tokyo",
+  "planner_export_exclude": [],
+  "planner_export_source": [],
+  "trusted_kit_sha": "f43d4f4db493e710fdade78b96b03f123acb8ea9",
+  "review": {
+    "provider": null
+  },
+  "publication": {
+    "remote": null,
+    "branch": null
+  }
+}
