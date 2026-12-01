@@ -5,7 +5,7 @@
   "timezone": "Asia/Tokyo",
   "planner_export_exclude": [],
   "planner_export_source": [],
-  "trusted_kit_sha": "89310edf557818be782b0524632c26559842739d",
+  "trusted_kit_sha": "4ddd0bdfebd955588e3e86a60a5e4c1f3a95f918",
   "review": {
     "provider": "claude"
   },
