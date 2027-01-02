@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "checklist",
+  "test_command": "python3 -m unittest discover -v",
+  "timezone": "Asia/Tokyo",
+  "planner_export_exclude": [],
+  "planner_export_source": [
+    "checklist.py"
+  ],
+  "review": {
+    "provider": "claude"
+  },
+  "publication": {
+    "remote": null,
+    "branch": null
+  }
+}
