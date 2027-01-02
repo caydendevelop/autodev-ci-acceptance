@@ -1,0 +1,228 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3813AE215FDA000000000051 /* Readout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3813AE215FDA000000000052 /* Readout.swift */; };
+		3813AE215FDA000000000001 /* ReadoutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3813AE215FDA000000000002 /* ReadoutApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3813AE215FDA000000000052 /* Readout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/ReadoutKit/Readout.swift; sourceTree = SOURCE_ROOT; };
+		3813AE215FDA000000000002 /* ReadoutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadoutApp.swift; sourceTree = "<group>"; };
+		3813AE215FDA000000000003 /* ReadoutApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReadoutApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3813AE215FDA000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3813AE215FDA000000000005 = {
+			isa = PBXGroup;
+			children = (
+				3813AE215FDA000000000006 /* ReadoutApp */,
+				3813AE215FDA000000000052 /* Readout.swift */,
+				3813AE215FDA000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3813AE215FDA000000000006 /* ReadoutApp */ = {
+			isa = PBXGroup;
+			children = (
+				3813AE215FDA000000000002 /* ReadoutApp.swift */,
+			);
+			path = ReadoutApp;
+			sourceTree = "<group>";
+		};
+		3813AE215FDA000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3813AE215FDA000000000003 /* ReadoutApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3813AE215FDA000000000008 /* ReadoutApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3813AE215FDA000000000011 /* Build configuration list for PBXNativeTarget "ReadoutApp" */;
+			buildPhases = (
+				3813AE215FDA00000000000B /* Sources */,
+				3813AE215FDA000000000004 /* Frameworks */,
+				3813AE215FDA00000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReadoutApp;
+			productName = ReadoutApp;
+			productReference = 3813AE215FDA000000000003 /* ReadoutApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3813AE215FDA000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3813AE215FDA000000000008 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3813AE215FDA000000000010 /* Build configuration list for PBXProject "ReadoutApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3813AE215FDA000000000005;
+			productRefGroup = 3813AE215FDA000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3813AE215FDA000000000008 /* ReadoutApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3813AE215FDA00000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3813AE215FDA00000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3813AE215FDA000000000001 /* ReadoutApp.swift in Sources */,
+				3813AE215FDA000000000051 /* Readout.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3813AE215FDA00000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 27.3.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3813AE215FDA00000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.3.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		3813AE215FDA00000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.3.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.autodev.ReadoutApp;
+				PRODUCT_NAME = ReadoutApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3813AE215FDA00000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.3.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.autodev.ReadoutApp;
+				PRODUCT_NAME = ReadoutApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3813AE215FDA000000000010 /* Build configuration list for PBXProject "ReadoutApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3813AE215FDA00000000000C /* Debug */,
+				3813AE215FDA00000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3813AE215FDA000000000011 /* Build configuration list for PBXNativeTarget "ReadoutApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3813AE215FDA00000000000E /* Debug */,
+				3813AE215FDA00000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3813AE215FDA000000000009 /* Project object */;
+}

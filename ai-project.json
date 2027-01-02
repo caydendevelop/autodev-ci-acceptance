@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "readout",
+  "test_command": "python3 -m unittest discover -v",
+  "timezone": "Asia/Tokyo",
+  "planner_export_exclude": [],
+  "planner_export_source": [
+    "Sources/ReadoutKit/Readout.swift"
+  ],
+  "review": {
+    "provider": "codex"
+  },
+  "publication": {
+    "remote": null,
+    "branch": null
+  }
+}
